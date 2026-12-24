@@ -1,6 +1,6 @@
 // Motor offline: guarda la app en el celular para que funcione sin internet.
 // Con internet busca siempre la versión más nueva; sin internet usa la copia guardada.
-const CACHE = 'indice-glucemico-v3';
+const CACHE = 'sanito-v6';
 const FILES = [
   './', './index.html', './data.js', './manifest.json',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'
